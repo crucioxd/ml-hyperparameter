@@ -33,7 +33,6 @@ AUTHOR_NAME = "Puneet"  # <-- change this to your name to brand the app
 
 
 # Streamlit warnings / caching
-st.set_option("deprecation.showPyplotGlobalUse", False)
 warnings.filterwarnings("ignore")
 
 # --- Page config ---
@@ -496,9 +495,7 @@ def main():
     # Show quick help and credits
     st.sidebar.markdown("---")
     st.sidebar.markdown(f"**Author:** {AUTHOR_NAME}")
-    st.sidebar.markdown(
-        "Based on an original demo project (MIT licensed). Keep LICENSE in repo.")
-    st.sidebar.markdown("---")
+
     st.sidebar.markdown(
         "Tip: upload a CSV with the target in the last column to quickly test your own dataset.")
 
